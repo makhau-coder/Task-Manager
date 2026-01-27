@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --gray: #212121;
+  --cyan: rgb(10,182,171);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;   /* IE & Edge */
+  scrollbar-width: none;      /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;              /* Chrome, Safari */
+}
