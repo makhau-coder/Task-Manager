@@ -1,5 +1,5 @@
 import React from 'react'
-import add from '/src/images/Add.png'
+import add from '../assets/images/Add.png'
 
 const Header = ({onAdd,handleChg,todo}) => {
   return (

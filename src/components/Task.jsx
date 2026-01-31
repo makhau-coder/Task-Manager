@@ -1,6 +1,6 @@
 import React from 'react'
-import deletepng from '/src/images/Delete.png'
-import edit from '/src/images/Edit.png'
+import deletepng from '../assets/images/Delete.png'
+import edit from '../assets/images/Edit.png'
 
 const Task = ({todo, todos, onDelete, onEdit, onHandleCheck}) => {
   return (
