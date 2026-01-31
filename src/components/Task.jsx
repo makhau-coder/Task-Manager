@@ -1,4 +1,6 @@
 import React from 'react'
+import deletepng from '/src/images/Delete.png'
+import edit from '/src/images/Edit.png'
 
 const Task = ({todo, todos, onDelete, onEdit, onHandleCheck}) => {
   return (
@@ -15,13 +17,13 @@ const Task = ({todo, todos, onDelete, onEdit, onHandleCheck}) => {
             <img
               onClick={() => onEdit(item.id)}
               className='w-4 h-4 sm:w-5 sm:h-5 cursor-pointer'
-              src='src/images/Edit.png'
+              src={edit}
               alt=''
             />
             <img
               onClick={() => onDelete(item.id)}
               className='w-4 h-4 sm:w-5 sm:h-5.25 cursor-pointer'
-              src='src/images/Delete.png'
+              src={deletepng}
               alt=''
             />
             <input type="checkbox" checked={item.isCompleted} onChange={() => onHandleCheck(item.id)} className='w-3 h-3 sm:w-4 sm:h-4 cursor-pointer '/>

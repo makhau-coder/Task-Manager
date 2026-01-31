@@ -1,4 +1,5 @@
 import React from 'react'
+import add from '/src/images/Add.png'
 
 const Header = ({onAdd,handleChg,todo}) => {
   return (
@@ -7,7 +8,7 @@ const Header = ({onAdd,handleChg,todo}) => {
       <div id="search" className='flex mr-2 sm:mr-10 items-center'>
         <input type="text" onChange={handleChg} value={todo} className='w-45 sm:w-100 h-8 sm:h-10 rounded-l-md bg-white focus:border-0 focus:outline-0 px-3' />
         <div id="addImg" onClick={onAdd} className='sm:w-9 w-8 h-8 sm:h-10 flex items-center justify-start bg-white rounded-r-md cursor-pointer '>
-          <img src="src/images/Add.png" className='invert w-8' alt="" />
+          <img src={add} className='invert w-8' alt="" />
         </div>
       </div>
     </div>
